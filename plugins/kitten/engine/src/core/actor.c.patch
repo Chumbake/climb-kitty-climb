@@ -1,0 +1,15 @@
+--- src/core/actor.c
++++ src/core/actor.c
+@@ -1,3 +1,4 @@
++#include "kitten.h"
+ #pragma bank 255
+ 
+ #include "actor.h"
+@@ -167,6 +168,7 @@
+ }
+ 
+ void actors_render(void) NONBANKED {
++    if (ck_active) { ck_render(); return; }
+     UBYTE _save = CURRENT_BANK;
+     static actor_t *actor;
+ 

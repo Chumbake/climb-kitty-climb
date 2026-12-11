@@ -1,0 +1,11 @@
+{
+  "version": "V18",
+  "width": 160,
+  "height": 144,
+  "uniqueTiles": 344,
+  "paletteCount": 8,
+  "colorsPerTile": 4,
+  "source": "../title-v9/concept.png",
+  "native": "title-native.png",
+  "method": "nearest native sampling, twelve source colors, eight optimized four-color tile palettes, no dithering"
+}

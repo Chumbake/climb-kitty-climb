@@ -1,0 +1,15 @@
+--- src/core/scroll.c
++++ src/core/scroll.c
+@@ -1,3 +1,4 @@
++#include "kitten.h"
+ #pragma bank 255
+ 
+ #include "scroll.h"
+@@ -67,6 +68,7 @@
+ }
+ 
+ void scroll_update(void) BANKED {
++    if (ck_active) { ck_scroll(); return; }
+     INT16 x, y;
+     UBYTE render = FALSE;
+ 

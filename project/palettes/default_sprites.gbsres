@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "default-sprite",
+  "name": "Tabby - White Gray Charcoal",
+  "colors": [
+    "FFFFFF",
+    "F5F5F2",
+    "929AA5",
+    "292E38"
+  ],
+  "defaultName": "Default Sprites",
+  "defaultColors": [
+    "F8F0E0",
+    "D88078",
+    "B05010",
+    "000000"
+  ]
+}

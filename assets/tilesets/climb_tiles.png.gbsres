@@ -1,0 +1,9 @@
+{
+  "_resourceType": "tileset",
+  "id": "b8691433-3ce5-5b17-8c8e-181747949b9d",
+  "name": "Climb Tiles",
+  "symbol": "tileset_climb",
+  "filename": "climb_tiles.png",
+  "width": 128,
+  "height": 120
+}
